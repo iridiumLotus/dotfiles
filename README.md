@@ -20,9 +20,9 @@ Custom Arch Linux + Hyprland setup.
 
 ```sh
 sudo pacman -S hyprland hypridle hyprlock hyprpaper kitty wofi neovim \
-  fastfetch btop cmus dolphin firefox brightnessctl playerctl wireplumber \
+  fastfetch btop cmus dolphin firefox brightnessctl playerctl wireplumber hyprshot \
   ttf-meslo-nerd ttf-jetbrains-mono-nerd noto-fonts
 
 # AUR (yay or paru)
-yay -S ags-hyprpanel-git hyprshot cli-visualizer
+yay -S ags-hyprpanel-git cli-visualizer
 ```

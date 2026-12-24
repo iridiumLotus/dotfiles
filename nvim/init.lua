@@ -27,11 +27,11 @@ require("lazy").setup({
     { "hrsh7th/cmp-buffer" }, -- Buffer completions
 
     -- File explorer
-    { "kyazdani42/nvim-tree.lua" },
-    { "kyazdani42/nvim-web-devicons" }, -- Icons for nvim-tree
+    { "nvim-tree/nvim-tree.lua" },
+    { "nvim-tree/nvim-web-devicons" }, -- Icons for nvim-tree
 
     -- Dashboard for Neovim with custom ASCII art
-    { "glepnir/dashboard-nvim" },
+    { "nvimdev/dashboard-nvim" },
 
     -- Catppuccin theme
     { "catppuccin/nvim", as = "catppuccin" },
